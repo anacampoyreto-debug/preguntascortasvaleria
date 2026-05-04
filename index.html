@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preguntas Cortas · Movimientos Migratorios</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(180deg,#dbeafe,#f8fafc);
+color:#0f172a;
+}
+
+.wrap{
+width:min(1400px,95%);
+margin:auto;
+padding:20px;
+}
+
+h1{
+text-align:center;
+font-size:42px;
+margin-bottom:10px;
+}
+
+.sub{
+text-align:center;
+font-size:18px;
+margin-bottom:25px;
+}
+
+.score{
+position:sticky;
+top:10px;
+background:white;
+padding:15px;
+border-radius:16px;
+text-align:center;
+font-size:24px;
+font-weight:bold;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+margin-bottom:20px;
+z-index:10;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+border-left:10px solid #2563eb;
+}
+
+.question{
+font-size:22px;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+textarea{
+width:100%;
+min-height:100px;
+border:2px solid #cbd5e1;
+border-radius:12px;
+padding:12px;
+font-size:16px;
+resize:vertical;
+}
+
+button{
+margin-top:15px;
+padding:12px 20px;
+border:none;
+border-radius:12px;
+background:#2563eb;
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+.feedback{
+margin-top:15px;
+padding:15px;
+border-radius:12px;
+display:none;
+font-size:16px;
+line-height:1.6;
+}
+
+.ok{
+background:#dcfce7;
+color:#166534;
+border:2px solid #22c55e;
+}
+
+.bad{
+background:#fee2e2;
+color:#991b1b;
+border:2px solid #ef4444;
+}
+
+.model{
+margin-top:12px;
+background:#f8fafc;
+padding:12px;
+border-radius:12px;
+border:1px dashed #94a3b8;
+}
+
+.final{
+background:white;
+padding:20px;
+border-radius:20px;
+margin-top:25px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.tip{
+background:#fef3c7;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+font-weight:bold;
+}
+
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<h1>🌍 PREGUNTAS CORTAS · MOVIMIENTOS MIGRATORIOS</h1>
+
+<p class="sub">
+Escribe respuestas cortas, claras y literales para sacar un 10 ⭐
+</p>
+
+<div class="score">
+PUNTUACIÓN: <span id="points">0</span> / 10
+</div>
+
+<!-- PREGUNTA 1 -->
+
+<div class="card">
+<div class="question">
+1. ¿Qué es un movimiento migratorio?
+</div>
+
+<textarea id="q1"></textarea>
+
+<button onclick="check1()">Corregir</button>
+
+<div id="f1" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 2 -->
+
+<div class="card">
+<div class="question">
+2. Diferencia entre emigrante e inmigrante.
+</div>
+
+<textarea id="q2"></textarea>
+
+<button onclick="check2()">Corregir</button>
+
+<div id="f2" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 3 -->
+
+<div class="card">
+<div class="question">
+3. ¿Qué es el éxodo rural?
+</div>
+
+<textarea id="q3"></textarea>
+
+<button onclick="check3()">Corregir</button>
+
+<div id="f3" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 4 -->
+
+<div class="card">
+<div class="question">
+4. Nombra dos causas de las migraciones.
+</div>
+
+<textarea id="q4"></textarea>
+
+<button onclick="check4()">Corregir</button>
+
+<div id="f4" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 5 -->
+
+<div class="card">
+<div class="question">
+5. ¿Qué es la xenofobia?
+</div>
+
+<textarea id="q5"></textarea>
+
+<button onclick="check5()">Corregir</button>
+
+<div id="f5" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 6 -->
+
+<div class="card">
+<div class="question">
+6. ¿Qué es la multiculturalidad?
+</div>
+
+<textarea id="q6"></textarea>
+
+<button onclick="check6()">Corregir</button>
+
+<div id="f6" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 7 -->
+
+<div class="card">
+<div class="question">
+7. ¿Qué consecuencias tienen las migraciones para los países receptores?
+</div>
+
+<textarea id="q7"></textarea>
+
+<button onclick="check7()">Corregir</button>
+
+<div id="f7" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 8 -->
+
+<div class="card">
+<div class="question">
+8. ¿Qué es la fuga de cerebros?
+</div>
+
+<textarea id="q8"></textarea>
+
+<button onclick="check8()">Corregir</button>
+
+<div id="f8" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 9 -->
+
+<div class="card">
+<div class="question">
+9. ¿Por qué emigraron muchos españoles a Europa entre 1960 y 1973?
+</div>
+
+<textarea id="q9"></textarea>
+
+<button onclick="check9()">Corregir</button>
+
+<div id="f9" class="feedback"></div>
+</div>
+
+<!-- PREGUNTA 10 -->
+
+<div class="card">
+<div class="question">
+10. ¿Qué es el saldo migratorio?
+</div>
+
+<textarea id="q10"></textarea>
+
+<button onclick="check10()">Corregir</button>
+
+<div id="f10" class="feedback"></div>
+</div>
+
+<div class="final">
+
+<h2>⭐ MODELOS PERFECTOS PARA COPIAR</h2>
+
+<div class="tip">
+👉 Respuestas cortas + vocabulario exacto = MÁS NOTA
+</div>
+
+<ul>
+<li><b>Movimiento migratorio:</b> desplazamiento de personas de un lugar a otro.</li>
+
+<li><b>Éxodo rural:</b> migración del campo a la ciudad.</li>
+
+<li><b>Xenofobia:</b> rechazo hacia los inmigrantes.</li>
+
+<li><b>Multiculturalidad:</b> convivencia de diferentes culturas.</li>
+
+<li><b>Fuga de cerebros:</b> emigración de personas preparadas.</li>
+
+<li><b>Saldo migratorio:</b> diferencia entre inmigrantes y emigrantes.</li>
+</ul>
+
+</div>
+
+</div>
+
+<script>
+
+let score = 0;
+let done = [];
+
+function addPoint(n){
+if(!done.includes(n)){
+score++;
+done.push(n);
+document.getElementById("points").innerHTML = score;
+}
+}
+
+function show(id,ok,text){
+let box=document.getElementById(id);
+
+box.style.display="block";
+
+if(ok){
+box.className="feedback ok";
+}else{
+box.className="feedback bad";
+}
+
+box.innerHTML=text;
+}
+
+function check1(){
+let t=document.getElementById("q1").value.toLowerCase();
+
+if(t.includes("desplaz")){
+addPoint(1);
+show("f1",true,"✅ Muy bien.<div class='model'><b>Modelo:</b> desplazamiento de personas de un lugar a otro.</div>");
+}else{
+show("f1",false,"❌ Debes explicar que es un desplazamiento de personas.");
+}
+}
+
+function check2(){
+let t=document.getElementById("q2").value.toLowerCase();
+
+if(t.includes("sale") && t.includes("llega")){
+addPoint(2);
+show("f2",true,"✅ Perfecto.<div class='model'><b>Modelo:</b> el emigrante sale de su país y el inmigrante llega a un país.</div>");
+}else{
+show("f2",false,"❌ Debes poner quién sale y quién llega.");
+}
+}
+
+function check3(){
+let t=document.getElementById("q3").value.toLowerCase();
+
+if(t.includes("campo") && t.includes("ciudad")){
+addPoint(3);
+show("f3",true,"✅ Correcto.<div class='model'><b>Modelo:</b> migración del campo a la ciudad.</div>");
+}else{
+show("f3",false,"❌ Recuerda: CAMPO → CIUDAD.");
+}
+}
+
+function check4(){
+let t=document.getElementById("q4").value.toLowerCase();
+
+if(
+t.includes("econ") ||
+t.includes("pol") ||
+t.includes("ambient") ||
+t.includes("social")
+){
+addPoint(4);
+show("f4",true,"✅ Bien hecho.<div class='model'><b>Modelo:</b> económicas y políticas.</div>");
+}else{
+show("f4",false,"❌ Debes nombrar causas migratorias.");
+}
+}
+
+function check5(){
+let t=document.getElementById("q5").value.toLowerCase();
+
+if(t.includes("rechazo")){
+addPoint(5);
+show("f5",true,"✅ Excelente.<div class='model'><b>Modelo:</b> rechazo hacia los inmigrantes.</div>");
+}else{
+show("f5",false,"❌ Falta explicar el rechazo al extranjero.");
+}
+}
+
+function check6(){
+let t=document.getElementById("q6").value.toLowerCase();
+
+if(t.includes("cult")){
+addPoint(6);
+show("f6",true,"✅ Muy bien.<div class='model'><b>Modelo:</b> convivencia de diferentes culturas.</div>");
+}else{
+show("f6",false,"❌ Debes hablar de convivencia cultural.");
+}
+}
+
+function check7(){
+let t=document.getElementById("q7").value.toLowerCase();
+
+if(
+t.includes("pobl") ||
+t.includes("mano")
+){
+addPoint(7);
+show("f7",true,"✅ Correcto.<div class='model'><b>Modelo:</b> aumenta la población y la mano de obra.</div>");
+}else{
+show("f7",false,"❌ Piensa en población y trabajo.");
+}
+}
+
+function check8(){
+let t=document.getElementById("q8").value.toLowerCase();
+
+if(
+t.includes("prepar") ||
+t.includes("estud")
+){
+addPoint(8);
+show("f8",true,"✅ Perfecto.<div class='model'><b>Modelo:</b> emigración de personas preparadas.</div>");
+}else{
+show("f8",false,"❌ Debes explicar que emigran personas cualificadas.");
+}
+}
+
+function check9(){
+let t=document.getElementById("q9").value.toLowerCase();
+
+if(
+t.includes("trab") ||
+t.includes("econ")
+){
+addPoint(9);
+show("f9",true,"✅ Muy bien.<div class='model'><b>Modelo:</b> emigraron por trabajo y motivos económicos.</div>");
+}else{
+show("f9",false,"❌ Debes mencionar trabajo o economía.");
+}
+}
+
+function check10(){
+let t=document.getElementById("q10").value.toLowerCase();
+
+if(
+t.includes("diferencia")
+){
+addPoint(10);
+show("f10",true,"✅ Excelente.<div class='model'><b>Modelo:</b> diferencia entre inmigrantes y emigrantes.</div>");
+}else{
+show("f10",false,"❌ Falta poner que es una diferencia.");
+}
+}
+
+</script>
+
+</body>
+</html>
